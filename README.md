@@ -7,6 +7,7 @@
 ![Arm NEON / SME2](https://img.shields.io/badge/Arm-NEON%20%2F%20SME2-0091BD?logo=arm&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-yellow.svg)
 [![Arm Developer Publication](https://img.shields.io/badge/Arm%20Developer-Publication-0091BD?logo=arm&logoColor=white)](https://developer.arm.com/community/arm-community-blogs/b/architectures-and-processors-blog/posts/accelerating-digital-signal-processing-with-arm-sme2-for-satellite-signal-acquisition)
+[![Arm Newsroom](https://img.shields.io/badge/Arm%20Newsroom-Top%20Innovations%20%7C%20Nov%202026-0091BD?logo=arm&logoColor=white)](https://newsroom.arm.com/blog/top-arm-based-innovations-in-november-2026)
 
 An open-source C++17 research implementation for satellite signal acquisition,
 combining validated Arm NEON and SME2 acceleration, reproducible performance
@@ -27,6 +28,8 @@ receiver or an operational satellite waveform implementation.
 Research by **Sylvester Kaczmarek, Arm Ambassador**. This repository provides
 the open-source implementation, reproducible experiments, correctness
 verification, and benchmark evidence accompanying the publication.
+
+**Featured by the Arm Editorial Team** among the [top Arm-based innovations of November 2026](https://newsroom.arm.com/blog/top-arm-based-innovations-in-november-2026), published on 1 December 2026.
 
 ## Research highlights
 
